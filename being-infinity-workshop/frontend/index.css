@@ -1,0 +1,38 @@
+#card {
+    border-style: solid;
+    width: 350px;
+    border-radius: 40px;
+    overflow: hidden;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+#card img{
+    width: 100%;
+}
+#card button{
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    padding: 4%;
+    width: 70%;
+}
+ #navbar {
+    border-style: solid;
+    text-align: center;
+    background-color: burlywood;
+    margin-bottom: 2%;
+    padding: 10px;
+
+ }
+
+ #navbar a{
+    padding:10px;
+    text-decoration: none;
+    color: black;
+ }
+ body{
+    margin: 0px;
+    
+ }
